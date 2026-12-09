@@ -41,6 +41,7 @@ export function PostList({ posts, activeKind }: Props) {
                 <span className={styles.body}>
                   <span className={styles.title}>{post.title}</span>
                   {post.excerpt && <span className={styles.excerpt}>{post.excerpt}</span>}
+                  <span className={styles.more} aria-hidden="true">Ver más →</span>
                 </span>
               </Link>
             </li>
